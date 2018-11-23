@@ -8,6 +8,6 @@
 
 **Update for the Gathering Storm Expansion** (WIP)
 
-Rework the User Interface
+**Rework the User Interface** (WIP)
 
 Make video tutorial (When new UI and GS Expansion features are added)
