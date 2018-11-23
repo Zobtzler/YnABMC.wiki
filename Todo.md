@@ -6,6 +6,8 @@
 
 ~~_Read Civ 5 log files for map generation and converting (0.2)_~~
 
-**Update for Gathering Storm** (WIP)
+**Update for the Gathering Storm Expansion** (WIP)
 
 Rework the User Interface
+
+Make video tutorial (When new UI and GS Expansion features are added)
