@@ -1,0 +1,1 @@
+Should any issues with the program occur, or if you have any questions, feel free to contact me on [Civfanatics](https://forums.civfanatics.com/members/zobtzler.306128/) or on [Reddit](https://www.reddit.com/u/Zobtzler)
