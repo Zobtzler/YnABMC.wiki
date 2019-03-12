@@ -6,10 +6,10 @@
 
 ~~_Read Civ 5 log files for map generation and converting (0.2)_~~
 
-**Update lake cliff generation yet again** (WIP)
+~~_Update for the Gathering Storm Expansion (0.3)_~~
 
-**Update for the Gathering Storm Expansion** (WIP)
+**Update lake cliff generation yet again** (WIP)
 
 **Rework the User Interface** (WIP)
 
-Make video tutorial (When new UI and GS Expansion features are added)
+Make video tutorial (When new UI is added)
