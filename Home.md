@@ -17,3 +17,5 @@ YnABMC can also read _.log_ files, generated ingame in Civ 6 using Gedemon's _Ye
 [Gedemon's guide to using the program with Worldbuilder](https://forums.civfanatics.com/threads/how-to-quickly-create-a-mod-from-a-civilization-6-map-using-zobtzlers-ynabmc-and-ynamp.637018/)
 
 [Gedemon's guide to converting Civ 5 maps to Civ 6](https://forums.civfanatics.com/threads/how-to-import-a-civ5-map-to-civ6-using-zobtzlers-ynabmc-and-ynamp.636940/)
+
+[Jack Lawton's Jörmungandr Real City Naming Tool](https://github.com/Jack-Lawton/Jormungandr)
